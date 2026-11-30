@@ -13,4 +13,4 @@ const f=t=>{if(stop)return;if(t-last>520&&nb<7){burst();last=t;nb++}x.globalComp
 const b=new Uint8Array(eb);const key=await crypto.subtle.importKey('raw',dk,'AES-GCM',false,['decrypt']);
 const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12));
 const un=await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();const u=URL.createObjectURL(new Blob([un],{type:'text/javascript'}));const s=document.createElement('script');s.src=u;s.onload=()=>{q('#lock').remove();URL.revokeObjectURL(u)};document.body.appendChild(s);
-}catch(_){m.textContent='الباسورد غلط، جرّب تاني.';q('#lock button').disabled=false;q('#pw').select()}});</script></body></html>
+}catch(_){m.textContent='العنوان غلط يا صاحبي';q('#lock button').disabled=false;q('#pw').select()}});</script></body></html>
